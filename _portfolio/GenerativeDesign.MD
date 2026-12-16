@@ -1,7 +1,7 @@
 ---
-title: "Hammer Machining/Fabrication"
+title: "Generative Design Project"
 order: 2
-excerpt: "Teaching students in the Machine Shop"
+excerpt: "Designing a skateboard truck"
 header:
   image: /assets/img/hammer.jpg
   teaser: /assets/img/hammer.jpg
