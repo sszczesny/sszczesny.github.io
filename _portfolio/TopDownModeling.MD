@@ -1,6 +1,6 @@
 ---
 title: "Top Down Modeling Project"
-order: 5
+order: 6
 excerpt: "Top Down Modeling to create a prosthetic device"
 header:
   image: /assets/img/hammer.jpg
