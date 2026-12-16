@@ -29,6 +29,7 @@ The hanger was then assembled with the physical electric skateboard components. 
 ![Physical Assembly Test](/assets/img/powderassembly.jpeg)
 
 ![GIF of belt turning](/assets/img/gif1.gif)
+![GIF of clearance during turning motion](/assets/img/turninggif.gif)
 
 ### Off-the-Shelf Parts
 
