@@ -22,9 +22,17 @@ Along with using the curvature of the probes, top-down modeling was also helpful
 To ensure that the probe holder was chemically compatible with germical wipes, it was printed with ABS. 
 
 
-
 # CAD Assembly
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfac51d3da5d071b7b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+## Physical Assembly Instructions
+
+1. Print both components with ABS
+2. Remove supports and smooth out surface
+3. Attach one end of the expansion spring to the arm of the clamp
+4. Slide the arm into the base
+5. Attach the other side of the spring to the base of the clamp
+6. Weave velcro strap through watch band
 
 When presenting the prototype to Ellie, she liked the velcro and retractable aspects. However, she prefered that the probe be perpendicular to her wrist as opposed to parallel. Future iterations would rotate the probe holder to this position. Another improvement would be to add grip to the clamps, and use a smaller spring to hold smaller probes better. 
 
