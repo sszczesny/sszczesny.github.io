@@ -1,7 +1,7 @@
 ---
 title: "Microfluidics"
-order: 2
-excerpt: "Teaching students in the Machine Shop"
+order: 6
+excerpt: "uFluidics Device Design"
 header:
   image: /assets/img/hammer.jpg
   teaser: /assets/img/hammer.jpg
@@ -11,6 +11,8 @@ gallery:
     alt: "placeholder image 1"
 ---
 
-I work in the Vanderbilt Machine Shop, and work to assist and teach students how to use the available machines for personal, extracurricular, and academic projects. I TA ME 1151, Introduction to Machining, and lead students in learning metalworking, measuring specifications, machining safety, and general shop knowledge. Their final project is using the mill and lathe to machine a metal hammer. 
+# Project Overview
+
+The purpose of this design was to use pinch flow fractionation to design and print microfluidic devices that can separate different side particles.  
 
 
