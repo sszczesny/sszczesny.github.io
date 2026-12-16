@@ -19,9 +19,11 @@ A solution that I wanted to design involved a retractable clamp that would fit d
 
 To ensure that the probe holder was chemically compatible with germical wipes, it was printed with ABS. 
 
-![Testing](/assets/img/ellietesting.jpeg)
+
 
 # CAD Assembly
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfac51d3da5d071b7b?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 When presenting the prototype to Ellie, she liked the velcro and retractable aspects. However, she prefered that the probe be perpendicular to her wrist as opposed to parallel. Future iterations would rotate the probe holder to this position. Another improvement would be to add grip to the clamps, and use a smaller spring to hold smaller probes better. 
+
+![Testing](/assets/img/ellietesting.jpeg)
