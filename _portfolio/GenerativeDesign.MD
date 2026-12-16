@@ -3,8 +3,8 @@ title: "Generative Design Project"
 order: 4
 excerpt: "Designing a Skateboard Truck"
 header:
-  image: /assets/img/syringe_image.png
-  teaser: /assets/img/syringe_image.png
+  image: /assets/img/skateboardrendering.png
+  teaser: /assets/img/skateboardrendering.png
 
 ---
 
@@ -45,7 +45,7 @@ The green preserve geometries selected were the ends of the axle, the pivot cup 
 | End Support | PLA |
 
 ## 3D Rendering of Assembly
-![Syringe Final Rendering](/assets/img/rendering.png)
+![Syringe Final Rendering](/assets/img/skateboardrendering.png)
 
 ## Final Assembly
 ![Syringe Final Assembly Photo](/assets/img/syringe_image.png)
