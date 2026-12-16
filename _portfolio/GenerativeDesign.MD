@@ -10,25 +10,13 @@ header:
 
 # Project Design Overview
 
-The syringe pump is a small tool used to steadily deliver specified volumes of liquid. Syringe pumps have applications in both healthcare and scientific research because they can deliver liquid volumes to a degree of accuracy beyond human capabilities.
+The purpose of this project was to use Generative Design to design an efficient and lightweight skateboard truck hanger for an electric skateboard. This hanger serves to connect the wheels to the board, endure rider and turner loads, and attach to a brushless DC motor. This component is typically a metal component, and will be designed in Fusion as such, but will be printed with the pSLS printer. 
 
-Our syringe pump operates by converting rotational motion into linear motion. An electrically powered stepper motor rotates a lead screw, causing the carriage to move forward and apply pressure to the plunger of the syringe. This pushes the plunger forward and causes liquid to eject from the tip of the syringe at a specified flow rate.
+## Generative Design Steps 
 
-The syringe pump was designed to be compatible with syringes of different diameters and volumes. Custom supports were designed in Fusion 360 to securely hold the syringe while also allowing different syringe sizes to be quickly switched in and out of the apparatus.
+Several steps were taken throughout this design process. The starting assembly was the original skateboard truck and motor system with an unoptimized truck, as seen in the figure below. From the original assembly, preserve geometries were carefully designed for which components of the original hanger should be included in the updated design. 
 
-The pump includes one button to start and pause its motion and an RGB LED to inform the user of its current state. The LED is green while the pump is running, yellow while it is paused, and red when the syringe is out of liquid. A limit switch is positioned on the carriage so that when the syringe has been emptied, the switch collides with the end support and stops the motion of the motor.
-
-The syringe pump was programmed using Arduino with the AccelStepper library to control the speed of the stepper motor. Calculations were used to convert a desired flow rate in mL/min into the steps per second required from the motor. The flow rate and internal diameter of the syringe can be changed in the program, allowing the pump to operate with different syringe sizes and desired flow rates.
-
-View the [Arduino Code](https://gist.github.com/sszczesny/63c3be88db641657d14363d45011b2e1)
-
-## Operating the Syringe Pump
-
-1) Upload the Arduino code and load the syringe with the required quantity of liquid.
-2) Place the syringe in the holder with the tip resting on the front support.
-3) Adjust the carriage until it rests against the syringe plunger.
-4) Enter the desired flow rate and internal diameter of the syringe.
-5) Start the pump using the control button. The pump will stop once the limit switch is reached.
+The green preserve geometries selected were the ends of the axle, the pivot cup interface, the motor mounting plate, and the kingpin cutout. 
 
 ## Parts Required
 
