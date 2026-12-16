@@ -17,6 +17,8 @@ This project involved an ER nurse named Ellie who has a hand deformity. She has 
 
 A solution that I wanted to design involved a retractable clamp that would fit different sized ultrasound probes with a spring design. The two components modeled for this solution include the clamp base, and the moveable arm. They are connected with an expansion spring, which causes the clamp to automatically close around the probe. The curves of the clamp were modeled around the curves of the probe. A velcro strap was cut and sewn to fit around her palm. 
 
+Along with using the curvature of the probes, top-down modeling was also helpful in making sure that both holding components fit together properly. The dovetail cutout needed the right amount of clearance, and the hooks for the spring had to be parallel. Using top down modeling to base the design of the arm off of the design of the base made this much easier. 
+
 To ensure that the probe holder was chemically compatible with germical wipes, it was printed with ABS. 
 
 
