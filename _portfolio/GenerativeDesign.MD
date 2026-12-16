@@ -52,9 +52,14 @@ The green preserve geometries selected were the ends of the axle, the pivot cup 
 
 ## CAD Model
 Aluminum Design
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfed87c06666428efa?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 Stainless Steel Design
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfe4bada184d1caf81?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+Aluminum Assembly
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfed87c06666428efa?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 
