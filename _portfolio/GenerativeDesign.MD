@@ -31,29 +31,16 @@ The hanger was then assembled with the physical electric skateboard components. 
 ![GIF of belt turning](/assets/img/gif1.gif)
 ![GIF of clearance during turning motion](/assets/img/turninggif.gif)
 
-### Off-the-Shelf Parts
+### Forces Applied
 
-| Part | Quantity |
-| --- | --- |
-| Stepper Motor | 1 |
-| Lead Screw | 1 |
-| Linear Rod | 1 |
-| Motor Coupler | 1 |
-| Arduino | 1 |
-| Limit Switch | 1 |
-| RGB LED | 1 |
-| Start/Pause Button | 1 |
-| Syringe | 1 |
+| Force | Magnitude | Location Applied | Rational
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
+| --- | --- | --- | --- |
 
-### 3D-Printed Parts
 
-| Part | Material |
-| --- | --- |
-| Motor Mounting Plate | ABS |
-| Carriage | PLA |
-| Custom End Support | PLA |
-| End Support for Syringe Tip | PLA |
-| End Support | PLA |
 
 ## 3D Rendering of Assembly
 ![Syringe Final Rendering](/assets/img/skateboardrendering.png)
@@ -63,7 +50,6 @@ The hanger was then assembled with the physical electric skateboard components. 
 
 ## CAD Model
 Aluminum Design
-
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
