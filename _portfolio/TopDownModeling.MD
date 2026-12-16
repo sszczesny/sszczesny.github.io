@@ -15,7 +15,9 @@ gallery:
 
 This project involved an ER nurse named Ellie who has a hand deformity. She has diffulty holding an ultrasound probe to find veins to do IVs. A top-down modeling approach was used to design an ultrasound probe holder for her. This product needed to be skin safe and compatability with cleaning wipes. She wanted to be able to easily take it on and off and use her palm for dexterity. 
 
-A solution that I wanted to design involved a retractable clamp that would fit different sized ultrasound probes with a spring design. The two components modeled for this solution include the clamp base, and the moveable arm. They are connected with an expansion spring, which causes the clamp to automatically close around the probe. 
+A solution that I wanted to design involved a retractable clamp that would fit different sized ultrasound probes with a spring design. The two components modeled for this solution include the clamp base, and the moveable arm. They are connected with an expansion spring, which causes the clamp to automatically close around the probe. The curves of the clamp were modeled around the curves of the probe. A velcro strap was cut and sewn to fit around her palm. 
+
+To ensure that the probe holder was chemically compatible with germical wipes, it was printed with ABS. 
 
 ![Testing](/assets/img/ellietesting.jpeg)
 
