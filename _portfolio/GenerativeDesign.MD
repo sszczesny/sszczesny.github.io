@@ -18,7 +18,10 @@ Several steps were taken throughout this design process. The starting assembly w
 
 The green preserve geometries selected were the ends of the axle, the pivot cup interface, the motor mounting plate, and the kingpin cutout. 
 
-## Parts Required
+## pSLS print and assembly
+
+![Hanger Print](/assets/img/powderprint.jpeg)
+![Physical Assembly Test](/assets/img/powderassembly.jpeg)
 
 ### Off-the-Shelf Parts
 
