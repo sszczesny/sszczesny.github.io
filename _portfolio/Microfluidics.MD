@@ -15,4 +15,7 @@ gallery:
 
 The purpose of this design was to use pinch flow fractionation to design and print microfluidic devices that can separate different side particles.  
 
+![Microfluidics Device](/assets/img/resin.jpeg)
+
+![Setup](/assets/img/fluidsetup.jpeg)
 
