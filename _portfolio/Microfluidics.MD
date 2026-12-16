@@ -3,11 +3,11 @@ title: "Microfluidics"
 order: 6
 excerpt: "uFluidics Device Design"
 header:
-  image: /assets/img/hammer.jpg
-  teaser: /assets/img/hammer.jpg
+  image: /assets/img/resin.jpeg
+  teaser: /assets/img/resin.jpeg
 gallery:
-  - url: /assets/img/hammer.jpg
-    image_path: /assets/img/hammer.jpg
+  - url: /assets/img/resin.jpeg
+    image_path: /assets/img/resin.jpeg
     alt: "placeholder image 1"
 ---
 
