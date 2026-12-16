@@ -31,6 +31,9 @@ The green preserve geometries selected were the ends of both axles, the pivot cu
 
 Obstacle geometries were selected to prevent material from being generated in areas occupied by other components of the skateboard assembly. These included the wheels, motor, pulleys, belt, bushings, baseplate, and hardware.
 
+![Obstacle Geometry](/assets/img/obstacles.png)
+
+
 Additional obstacles were created to account for the surrounding space occupied by the skateboard deck and ground. These geometries helped limit the overall size of the generated hanger and prevent material from extending into areas that could interfere with the operation of the skateboard.
 
 ### Structural Loads and Constraints
