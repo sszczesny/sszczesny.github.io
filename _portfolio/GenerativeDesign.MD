@@ -1,4 +1,3 @@
-
 ---
 title: "Generative Design Project"
 order: 4
