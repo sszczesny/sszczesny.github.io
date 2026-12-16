@@ -5,6 +5,10 @@ excerpt: "Designing a Skateboard Truck"
 header:
   image: /assets/img/skateboardrendering.png
   teaser: /assets/img/skateboardrendering.png
+gallery:
+  - url: /assets/img/skateboardrendering.png
+    image_path: /assets/img/skateboardrendering.png
+    alt: "placeholder image 1"
 ---
 
 # Project Design Overview
