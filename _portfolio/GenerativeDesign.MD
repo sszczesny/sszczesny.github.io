@@ -26,7 +26,7 @@ After the optimal generative design option was chosen and proven to have no inte
 
 The hanger was then assembled with the physical electric skateboard components. It successfully fit into the pivot point and wheels. The kingpin fit and the motor mounting plate was bolted on without issue. The belt and gears had proper clearance for movement. No issues were found during assembly. 
 
-![Physical Assembly Test](/assets/img/powderassembly.jpeg)
+![Physical Assembly Test](/assets/img/IMG_7208.jpeg)
 
 ![GIF of belt turning](/assets/img/gif1.gif)
 ![GIF of clearance during turning motion](/assets/img/turninggif.gif)
