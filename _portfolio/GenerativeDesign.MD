@@ -22,7 +22,7 @@ The green preserve geometries selected were the ends of the axle, the pivot cup 
 
 After the optimal generative design option was chosen and proven to have no interferences, it was powder printed. Although this does not demonstrate the proper material properties of a typical metal truck, it was an efficient way to print all of the details and curvature of the model.
 
-![Hanger Print](/assets/img/powderprint.jpeg)
+![Hanger Print](/assets/img/IMG_7231.jpeg)
 
 The hanger was then assembled with the physical electric skateboard components. It successfully fit into the pivot point and wheels. The kingpin fit and the motor mounting plate was bolted on without issue. The belt and gears had proper clearance for movement. No issues were found during assembly. 
 
