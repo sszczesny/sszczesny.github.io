@@ -197,11 +197,6 @@ The assembled hanger was tested to evaluate the movement of the belt-driven syst
 
 *Figure 12. Rendering of the final generatively designed hanger integrated into the electric skateboard truck assembly.*
 
-### Final Physical Assembly
-
-![Skateboard Truck Final Physical Assembly](/assets/img/IMG_7208.jpeg)
-
-*Figure 13. Final physical assembly of the printed hanger with the existing electric skateboard components.*
 
 ## Discussion
 
