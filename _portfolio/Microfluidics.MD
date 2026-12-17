@@ -49,13 +49,17 @@ The points plotted on the Fusion sketch represent the theoretical positions of t
 
 | Dimension | Value | Explanation |
 | --- | --- | --- |
-| Narrow enhancing width | 2.75 mm | |
+| Narrow enhancing width | 2.75 mm | Increases hydraulic resistance while maintaining 0.3mm of clearance between theoretical between the largest particle and snake |
+| Wide enhancing width | 10 mm | Chosen to optimize expansion of particle trajectories with hydraulic resistance|
+| Wide enhancing length | 8.25mm | Recommended value for balancing snack geometry with available outlet space|
+| Snake thickness | 1.5mm | Large enough for sufficient bonding|
+| Sink Width | 7.5mm | Chosen based on enhancing width ratio |
 
-The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider.
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. From the Fusion model, the equations predicted that the particles would separate a minimum of 1.7mm apart from eachother. 
 
 ## Manufacturing Instructions
 
-After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
+Because this is a mold for the casting PDMS, the voids for the device were modeled as solid features. For inlets and outlets, a 1 mm post was extruded just above the top of the mold to create a hole that would be compatible with the microfluidic barb. After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
 
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
 
