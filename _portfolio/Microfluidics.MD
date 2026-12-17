@@ -29,7 +29,7 @@ The design of the resin mold involved many decisions, such as choosing the outle
 
 ![right side of CAD](/assets/img/cad_dimensions2.png)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/iJv1x9GGce8?si=K7HiHYpHvqlduRbh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 ## Instructions and Discussion
 
@@ -41,9 +41,16 @@ After the drying, the part was cured for 60 seconds with no heat. Support materi
 
 ![Plasma Treating](/assets/img/Plasma-Treating-Image.jpg)
 
+
+
 ![Microfluidics Device](/assets/img/resin.jpeg)
 
-
+After the microfluidic device was casted and assembled, it could be tested. This was done by inserting it into the testing setup as shown. The outlet flow rates were set to the values calculated based on the flow model, which are equal to the width of the given outlet divided by the width of the entire device (19mm).  
 
 ![Setup](/assets/img/fluidsetup.jpeg)
 
+The testing revealed that the particles start to separate, but then don't separate enough and are sucked into the same channel. To solve this problem, the outlet buffer rate flow was increased  and the top flow rate was decreased. As you can see at the end of the video, this starts to pull the larger particles in the right direction, but is not effective for all particles. 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/iJv1x9GGce8?si=K7HiHYpHvqlduRbh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+I believe to avoid this problem you should make the snake drop off less deep, and in future iterations I would investigate this value. 
