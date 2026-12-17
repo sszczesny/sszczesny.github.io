@@ -49,25 +49,37 @@ The points plotted on the Fusion sketch represent the theoretical positions of t
 
 | Dimension | Value | Explanation |
 | --- | --- | --- |
-| Narrow enhancing width | 2.75 mm | Increases hydraulic resistance while maintaining 0.3mm of clearance between theoretical between the largest particle and snake |
-| Wide enhancing width | 10 mm | Chosen to optimize expansion of particle trajectories with hydraulic resistance|
-| Wide enhancing length | 8.25mm | Recommended value for balancing snack geometry with available outlet space|
-| Snake thickness | 1.5mm | Large enough for sufficient bonding|
-| Sink Width | 7.5mm | Chosen based on enhancing width ratio |
+| Narrow enhancing width | 2.75 mm | Increases hydraulic resistance while maintaining 0.3 mm of theoretical clearance between the largest particle and the snake. |
+| Wide enhancing width | 10 mm | Chosen to balance the expansion of particle trajectories with hydraulic resistance. |
+| Wide enhancing length | 8.25 mm | Selected to balance the snake geometry with the available outlet space. |
+| Snake thickness | 1.5 mm | Large enough to provide sufficient bonding area. |
+| Sink width | 7.5 mm | Determined by the enhancing width and snake thickness. |
 
-The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. From the Fusion model, the equations predicted that the particles would separate a minimum of 1.7mm apart from eachother. 
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations.
 
 ## Manufacturing Instructions
 
-Because this is a mold for the casting PDMS, the voids for the device were modeled as solid features. For inlets and outlets, a 1 mm post was extruded just above the top of the mold to create a hole that would be compatible with the microfluidic barb. After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
+### Mold Design and Resin Printing
 
-It was important to use resin printing over over manufacturing methods because of the ability to create high resolution, smooth parts. These molds have very small details that must be precisely printed or the particle filtration will not perform as predicted. 
+It was important to use resin printing over other manufacturing methods because of its ability to create high-resolution, smooth parts. These molds have very small details that must be precisely printed, or the particle separation will not perform as predicted.
+
+Because this mold was used for casting PDMS, the voids in the final device were modeled as solid features. For the inlets and outlets, 1 mm diameter posts were extruded just above the top of the mold to create holes that would be compatible with the microfluidic barbs.
+
+After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes.
+
+One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
+
+After drying, the part was cured for 60 seconds without heat. Support material was then removed.
 
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
 
 *Figure 3: Resin-printed mold used to cast the PDMS microfluidic device.*
 
-After drying, the part was cured for 60 seconds without heat. Support material was then removed. After the mold was resin-printed, my professor used the mold to create the microfluidic device of PDMS. The PDMS was mized at a ratio of 10:1, and then degassed to remove air bubbles and avoid defects. The liquid PDMS was then poured into the resin-printed mold, and cured overnight. Once it was fully cured, the PDMS was carefully removed from the resin mold. The device is not yet complete because it needs a lid for the open side. A glass slide was prepared to be bonded to the PDMS with a Plasma treatment process, and then placed on top of the PDMS. 
+### PDMS Casting and Assembly
+
+After the mold was resin-printed, my professor used it to create the microfluidic device out of PDMS. The PDMS base and curing agent were mixed at a ratio of 10:1 and then degassed to remove air bubbles and avoid defects. The liquid PDMS was then poured into the resin-printed mold and cured overnight. Once it was fully cured, the PDMS was carefully removed from the resin mold.
+
+The device was not yet complete because the open side of the channels needed to be sealed. The glass slide and PDMS surfaces were prepared for bonding through a plasma treatment process. The two surfaces were then brought into contact to seal the channels.
 
 ![Plasma Treating](/assets/img/plasma.jpg)
 
@@ -85,7 +97,7 @@ After the microfluidic device was cast and assembled, it could be tested. This w
 
 *Figure 6: Experimental setup used to test particle separation in the microfluidic device.*
 
-Testing revealed that the particles started to separate but did not separate enough and were pulled into the same channel. To address this problem, the buffer outlet flow rate was increased, and the top outlet flow rate was decreased. As shown at the end of the video, this started to pull the larger particles in the correct direction but was not effective for all particles. 
+Testing revealed that the particles started to separate but did not separate enough and were pulled into the same channel. To address this problem, the buffer outlet flow rate was increased, and the top outlet flow rate was decreased. As shown at the end of the video, this started to pull the larger particles in the correct direction but was not effective for all particles.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iJv1x9GGce8?si=K7HiHYpHvqlduRbh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -93,7 +105,14 @@ Testing revealed that the particles started to separate but did not separate eno
 
 ## Discussion
 
+### Future Design Improvements
+
 I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension. Another issue with my device was the positioning of the outlets.
 
-For future applications, this design could accommodate a wider range of particle sizes, but changes would be made to the dimensions. One limiting factor is the surface roughness - for this project our particles couldn't be smaller than the surface roughness of 50 microns. Pinch width and channel height would need to be adjusted based on the particle size. The theoretical particle positions would also need to be recalculated based on the particle sizes, and the outlet positions would be altered to match them. Some factors that limit minimum particle size include smoothness of the mold and printer resolution. 
+### Accommodating a Wider Range of Particle Sizes
 
+For future applications, this design could accommodate a wider range of particle sizes, but changes would need to be made to the dimensions. The pinch width and channel height would need to be adjusted based on the particle sizes. The theoretical particle positions would also need to be recalculated, and the outlet positions would be altered to match them.
+
+### Minimum Particle Size Limitations
+
+Some factors that limit the minimum particle size include the smoothness of the mold and printer resolution. One limiting factor is the surface roughness of the channels. For this project, our particles could not be smaller than the approximate surface roughness of 50 microns.
