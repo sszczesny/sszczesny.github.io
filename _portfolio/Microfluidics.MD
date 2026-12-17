@@ -92,7 +92,7 @@ The device was not yet complete because the open side of the channels needed to 
 
 ## Testing and Results
 
-After the microfluidic device was cast and assembled, it could be tested. This was done by inserting it into the testing setup, as shown below. The outlet flow rates were set to values calculated based on the flow model. The fraction of the total flow rate for each outlet was calculated by dividing the width of its collection region by the width of the broadening section (19 mm).
+After the microfluidic device was cast and assembled, it could be tested. This was done by inserting it into the testing setup, as shown below. The inlet syringes pushed in the buffer solution and particle solution. The outlet flow rates were set to values calculated based on the flow model. The fraction of the total flow rate for each outlet was calculated by dividing the width of its collection region by the width of the broadening section (19 mm). The results were examined and recorded. 
 
 ![Setup](/assets/img/fluidsetup.jpeg)
 
