@@ -11,11 +11,11 @@ gallery:
     alt: "placeholder image 1"
 ---
 
-# Project Overview
+## Project Overview
 
-This project involved an ER nurse named Ellie who has a hand deformity. She has diffulty holding an ultrasound probe to find veins to do IVs. A top-down modeling approach was used to design an ultrasound probe holder for her. This product needed to be skin safe and compatability with cleaning wipes. She wanted to be able to easily take it on and off and use her palm for dexterity. 
+This project involved an ER nurse named Ellie who has a hand deformity. She has difficulty holding an ultrasound probe to find veins while doing IVs. A top-down modeling approach was used to design an ultrasound probe holder for her. This product needed to be skin safe and compatability with cleaning wipes. She wanted to be able to easily take it on and off and use her palm for dexterity. 
 
-A solution that I wanted to design involved a retractable clamp that would fit different sized ultrasound probes with a spring design. The two components modeled for this solution include the clamp base, and the moveable arm. They are connected with an expansion spring, which causes the clamp to automatically close around the probe. The curves of the clamp were modeled around the curves of the probe. A velcro strap was cut and sewn to fit around her palm. 
+A solution that I wanted to design involved a retractable clamp that would fit different sized ultrasound probes with a spring design. The two components modeled for this solution include the clamp base, and the moveable arm. They are connected with an expansion spring, which causes the clamp to automatically close around the probe. The curves of the clamp were modeled around the curves of the probe. A velcro strap was cut and sewn to fit around her palm. The watch band where the velcro strap goes through is also compatible with the silicon band if she prefers. 
 
 Along with using the curvature of the probes, top-down modeling was also helpful in making sure that both holding components fit together properly. The dovetail cutout needed the right amount of clearance, and the hooks for the spring had to be parallel. Using top down modeling to base the design of the arm off of the design of the base made this much easier. 
 
