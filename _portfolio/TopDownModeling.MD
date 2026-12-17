@@ -36,6 +36,6 @@ To ensure that the probe holder was chemically compatible with germical wipes, i
 
 ![Physical Assembly](/assets/img/clampholder.jpeg)
 
-When presenting the prototype to Ellie, she liked the velcro and retractable aspects. However, she prefered that the probe be perpendicular to her wrist as opposed to parallel. Future iterations would rotate the probe holder to this position. Another improvement would be to add grip to the clamps, and use a smaller spring to hold smaller probes better. 
+When presenting the prototype to Ellie, she liked the velcro and retractable aspects. The clamp closed around both probe sizes while attached to her palm. However, she prefered that the probe be perpendicular to her wrist as opposed to parallel. Future iterations would rotate the probe holder to this position. Another improvement would be to add grip to the clamps, and use a smaller spring to hold smaller probes better. 
 
 ![Testing](/assets/img/ellietesting.jpeg)
