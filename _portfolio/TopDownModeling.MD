@@ -42,6 +42,6 @@ When I presented the prototype to Ellie, she liked the Velcro strap and retracta
 
 ![Testing](/assets/img/ellietesting.jpeg)
 
-This image shows Ellie testing the device. Before this testing, the device was tested on a plaster model of her hand with the powder-printed probes.
+This image shows Ellie testing the device. She gave great feedback about all of the devices. Before this testing, the device was tested on a plaster model of her hand with the powder-printed probes.
 
 Overall, top-down modeling was a useful approach for this project that made iterating much easier. It helped me learn that there is always a way to know if a design will work on CAD without testing a physical model. 
