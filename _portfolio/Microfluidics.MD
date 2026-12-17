@@ -43,7 +43,7 @@ After the CAD was completed, the mold was printed with Clear V5 Resin. After the
 
 After drying, the part was cured for 60 seconds without heat. Support material was then removed.
 
-![Plasma Treating](/assets/img/Plasma-Treating-Image.jpg)
+![Plasma Treating](/assets/img/plasma.jpg)
 
 *Figure 4: Plasma treatment process used to prepare the PDMS and glass surfaces for bonding.*
 
