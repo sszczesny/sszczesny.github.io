@@ -19,6 +19,10 @@ The purpose of this design was to use pinch flow fractionation (PFF) to design a
 
 ## Design
 
+![Part 1 of CAD](/assets/img/cad_dimensions1.png)
+
+![Part 2 of CAD](/assets/img/cad_dimensions2.png)
+
 ## Discussion
 
 ![Microfluidics Device](/assets/img/resin.jpeg)
