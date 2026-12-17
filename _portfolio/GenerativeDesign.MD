@@ -40,20 +40,6 @@ Additional obstacles were created to account for the surrounding space occupied 
 
 Several forces were applied to the preserve geometries to simulate the loads that the hanger would experience during operation. These included forces associated with rider weight, turning, motor torque, belt tension, and acceleration and braking.
 
-*Table of Forces Utilized*
-| Force | Magnitude | Location Applied | Rationale |
-| --- | --- | --- | --- |
-| Gravity | 9.81 m/s² | Entire model | Accounts for the weight of the hanger. |
-| Left Vertical Axle Load | 450 N | Left axle | Represents rider weight and dynamic loading. |
-| Right Vertical Axle Load | 450 N | Right axle | Represents rider weight and dynamic loading. |
-| Left Lateral Axle Load | 110 N | Left axle | Represents lateral loading during turning. |
-| Right Lateral Axle Load | 110 N | Right axle | Represents lateral loading during turning. |
-| Motor Weight | 9 N | Motor mounting plate (remote force at motor body) | Accounts for the weight of the motor. |
-| Motor Reaction Torque | 4 N·m | Motor mounting plate | Represents the reaction torque produced by the motor. |
-| Motor Pulley Belt Force | 520 N | Motor mounting plate (remote force at motor pulley) | Represents the force exerted by the belt on the motor pulley. |
-| Driven Pulley Belt Force | 520 N | Driven axle (remote force at driven pulley) | Represents the opposing belt force on the wheel pulley. |
-| Traction Force | 267 N | Driven axle (remote force) | Represents the force generated during acceleration and braking. |
-
 ### Load Calculations and Assumptions
 
 The forces applied throughout the generative design study were calculated to represent the loads that an electric skateboard truck would experience. Several assumptions were made about the weight of the rider, acceleration of the skateboard, and operation of the motor and belt system. It was assumed that the rider's mass was 90 kg.
@@ -86,15 +72,36 @@ Assuming the two sides of the belt were approximately parallel, the total force 
 
 A traction force was applied to account for the friction transferred from the ground to the driven wheel during acceleration and braking. An acceleration of approximately 0.3g was assumed. Using the equation F = ma, the traction force was calculated to be 90 × 0.3 × 9.81 = around 267 N. Since the skateboard is driven by a single motor and wheel, the entire traction force was applied to the driven wheel. This was applied as a remote force at the approximate point of contact between the wheel and the ground to account for the moment created by the radius of the wheel. The direction of this force was adjusted between the acceleration and braking load cases.
 
+*Table of Forces Utilized*
+| Force | Magnitude | Location Applied | Rationale |
+| --- | --- | --- | --- |
+| Gravity | 9.81 m/s² | Entire model | Accounts for the weight of the hanger. |
+| Left Vertical Axle Load | 450 N | Left axle | Represents rider weight and dynamic loading. |
+| Right Vertical Axle Load | 450 N | Right axle | Represents rider weight and dynamic loading. |
+| Left Lateral Axle Load | 110 N | Left axle | Represents lateral loading during turning. |
+| Right Lateral Axle Load | 110 N | Right axle | Represents lateral loading during turning. |
+| Motor Weight | 9 N | Motor mounting plate (remote force at motor body) | Accounts for the weight of the motor. |
+| Motor Reaction Torque | 4 N·m | Motor mounting plate | Represents the reaction torque produced by the motor. |
+| Motor Pulley Belt Force | 520 N | Motor mounting plate (remote force at motor pulley) | Represents the force exerted by the belt on the motor pulley. |
+| Driven Pulley Belt Force | 520 N | Driven axle (remote force at driven pulley) | Represents the opposing belt force on the wheel pulley. |
+| Traction Force | 267 N | Driven axle (remote force) | Represents the force generated during acceleration and braking. |
+
 #### Load Cases and Safety Factor
 
 Multiple load cases were created to account for the different directions of loading that the skateboard truck would experience during operation. This allowed the generative design study to consider multiple riding conditions rather than optimizing the hanger for a single loading scenario. The direction of the relevant forces and moments was adjusted for each load case. A minimum safety factor of 2 was selected to account for uncertainty in the estimated loads and operating conditions. Fixed constraints were applied at the pivot cup interface and the kingpin and bushing seat to represent the support provided by the baseplate.
 
 ### Design Objectives and Materials
 
-The objective of the generative design study was to minimize the mass of the hanger while maintaining a minimum factor of safety of 2. Two materials were selected for comparison: Aluminum AlSi10Mg and Stainless Steel 17-4 PH.
+The objective of the generative design study was to minimize the mass of the hanger while maintaining a minimum factor of safety of 2. Two materials were selected for comparison: Aluminum AlSi10Mg and Stainless Steel 17-4 PH. The manufacturing method was set to unrestricted to allow Fusion to generate efficient geometries without being limited by traditional manufacturing methods.
 
-The manufacturing method was set to unrestricted to allow Fusion to generate efficient geometries without being limited by traditional manufacturing methods.
+### Design Iterations
+
+Some issues on early iterations include interference with the large wheel pulley that would restrict motion, and interference along the side of the baseplate. To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study. Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger. 
+
+*Example of hanger interference with assembly: Solved by enlargening offset*
+![Interference](/assets/img/interference.png)
+
+The updated design was then evaluated within the original assembly to ensure that the hanger could accommodate the existing components and their intended movement.
 
 ## Generative Design Results
 
@@ -102,27 +109,25 @@ The manufacturing method was set to unrestricted to allow Fusion to generate eff
 
 The initial generative design study produced two converged outcomes, one for each material. Both outcomes met the minimum factor of safety requirement but differed in mass, displacement, and overall geometry.
 
-The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement.
+*Table of Final Iteration: Aluminum vs. Stainless Steel Design *
+| Material | Aluminum | Stainless Steel |
+| Mass (kg) | 0.16  | 0.48 |
+| Min. Safety Factor | 2.288 | 5.713 |
+| Max von Mises Stress (MPa) | 104.916 | 105.025 |
 
-The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
-
-### Design Iterations
-
-Some issues on early iterations include interference with the large wheel pulley that would restrict motion, and interference along the side of the baseplate. To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study. Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger. 
-
-The updated design was then evaluated within the original assembly to ensure that the hanger could accommodate the existing components and their intended movement.
-
-*CAD model of the generatively designed aluminum hanger.*
-
-### Stainless Steel Hanger Design
-
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
-
-*CAD model of the generatively designed stainless steel hanger.*
+*CAD model of the generatively designed Aluminum hanger.*
 
 ### Aluminum Hanger Assembly
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfed87c06666428efa?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+
+*CAD model of the generatively designed stainless steel hanger.*
+
+### Stainless Steel Hanger Design
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe> 
+
+The Aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
 
 ## pSLS Printing and Physical Assembly
 
