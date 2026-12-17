@@ -39,7 +39,7 @@ After the CAD was completed, the mold was printed with Clear V5 Resin. After the
 
 After the drying, the part was cured for 60 seconds with no heat. Support material was then removed. 
 
-![Plasma Treating](/assets/img/Plasma-Treating-Image (2).jpg)
+![Plasma Treating](/assets/img/Plasma-Treating-Image.jpg)
 
 ![Microfluidics Device](/assets/img/resin.jpeg)
 
