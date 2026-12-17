@@ -25,7 +25,7 @@ Several steps were taken throughout the generative design process. The starting 
 
 The original hanger was split into several separate bodies to isolate the functional interfaces that needed to maintain their original geometry and dimensions.
 
-The green preserve geometries selected were the ends of both axles, the pivot cup interface, the motor mounting plate, and the kingpin cutout and bushing seat. Preserving these geometries ensured that the newly generated hanger would remain compatible with the existing skateboard components.
+The green preserve geometries selected were the ends of both axles, the pivot cup interface, the motor mounting plate, and the kingpin cutout and bushing seat. Preserving these geometries ensured that the newly generated hanger would remain compatible with the existing skateboard components. The original hanger was not preserved after the kingpin cutout and axles were saved to allow the generative design to create a more efficient structure over it. 
 
 ### Obstacle Geometry
 
@@ -108,9 +108,7 @@ The generated hanger was inserted into the original skateboard assembly to evalu
 
 ### Design Iterations
 
-To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study.
-
-Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger.
+Some issues on early iterations include interference with the large wheel pulley that would restrict motion, and interference along the side of the baseplate. To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study. Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger. 
 
 The updated design was then evaluated within the original assembly to ensure that the hanger could accommodate the existing components and their intended movement.
 
