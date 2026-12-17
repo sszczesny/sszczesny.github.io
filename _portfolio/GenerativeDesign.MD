@@ -151,7 +151,7 @@ The initial generative design study produced two converged outcomes, one for eac
 
 The stress view for the aluminum design is shown above, with low to ideal stress values at all points. Overall, the hanger will withstand bending, shear, and torsional forces. Bending in the weight of the rider, shear in the turning forces. Motor reaction torque is an example of the torsional loading. Generative design was able to consider all of these types of forces. 
 
-Visually, the aluminum and stainless steel designs are very similar. The stainless steel design is three times as heavy as the aluminum design but has a much higher minimum safety factor. They have similar values for maximum von Mises stress. The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
+Visually, the aluminum and stainless steel designs are very similar. The stainless steel design is three times as heavy as the aluminum design but has a much higher minimum safety factor. They have similar values for maximum von Mises stress. The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. 
 
 ## pSLS Printing and Physical Assembly
 
