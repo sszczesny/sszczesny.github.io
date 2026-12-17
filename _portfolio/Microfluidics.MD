@@ -13,7 +13,13 @@ gallery:
 
 # Project Overview
 
-The purpose of this design was to use pinch flow fractionation to design and print microfluidic devices that can separate different side particles.  
+The purpose of this design was to use pinch flow fractionation (PFF) to design and print microfluidic devices that can separate different side particles. The concepts of PFF were used to design a mold in Fusion and resin print this mold. A microfluidic device would be made by casting the mold with polydimethylsiloxane before sealing it with glass. 
+
+## Introduction
+
+## Design
+
+## Discussion
 
 ![Microfluidics Device](/assets/img/resin.jpeg)
 
