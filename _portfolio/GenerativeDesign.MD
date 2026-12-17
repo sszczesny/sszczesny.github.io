@@ -97,7 +97,7 @@ A traction force was applied to account for the friction transferred from the gr
 
 #### Load Cases and Safety Factor
 
-Multiple load cases were created to account for the different directions of loading that the skateboard truck would experience during operation. This allowed the generative design study to consider multiple riding conditions rather than optimizing the hanger for a single loading scenario. The direction of the relevant forces and moments was adjusted for each load case. A minimum safety factor of 2 was selected to account for uncertainty in the estimated loads and operating conditions. Fixed constraints were applied at the pivot cup interface and the kingpin and bushing seat to represent the support provided by the baseplate.
+Multiple load cases were created to account for the different directions of loading that the skateboard truck would experience during operation. Four load cases were created to represent acceleration, braking, left turns, and right turns, with the directions of the relevant forces and moments adjusted for each case. This allowed the generative design study to consider multiple riding conditions rather than optimizing the hanger for a single loading scenario. The direction of the relevant forces and moments was adjusted for each load case. A minimum safety factor of 2 was selected to account for uncertainty in the estimated loads and operating conditions. Fixed constraints were applied at the pivot cup interface and the kingpin and bushing seat to represent the support provided by the baseplate.
 
 ### Design Objectives and Materials
 
