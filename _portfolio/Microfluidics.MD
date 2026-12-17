@@ -61,6 +61,8 @@ The final theoretical particle positions were included in the sketch for referen
 
 Because this is a mold for the casting PDMS, the voids for the device were modeled as solid features. For inlets and outlets, a 1 mm post was extruded just above the top of the mold to create a hole that would be compatible with the microfluidic barb. After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
 
+It was important to use resin printing over over manufacturing methods because of the ability to create high resolution, smooth parts. These molds have very small details that must be precisely printed or the particle filtration will not perform as predicted. 
+
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
 
 *Figure 3: Resin-printed mold used to cast the PDMS microfluidic device.*
@@ -83,7 +85,7 @@ After the microfluidic device was cast and assembled, it could be tested. This w
 
 *Figure 6: Experimental setup used to test particle separation in the microfluidic device.*
 
-Testing revealed that the particles started to separate but did not separate enough and were pulled into the same channel. To address this problem, the buffer outlet flow rate was increased, and the top outlet flow rate was decreased. As shown at the end of the video, this started to pull the larger particles in the correct direction but was not effective for all particles.
+Testing revealed that the particles started to separate but did not separate enough and were pulled into the same channel. To address this problem, the buffer outlet flow rate was increased, and the top outlet flow rate was decreased. As shown at the end of the video, this started to pull the larger particles in the correct direction but was not effective for all particles. 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iJv1x9GGce8?si=K7HiHYpHvqlduRbh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -92,3 +94,6 @@ Testing revealed that the particles started to separate but did not separate eno
 ## Discussion
 
 I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension. Another issue with my device was the positioning of the outlets.
+
+For future applications, this design could accommodate a wider range of particle sizes, but changes would be made to the dimensions. One limiting factor is the surface roughness - for this project our particles couldn't be smaller than the surface roughness of 50 microns. Pinch width and channel height would need to be adjusted based on the particle size. The theoretical particle positions would also need to be recalculated based on the particle sizes, and the outlet positions would be altered to match them. Some factors that limit minimum particle size include smoothness of the mold and printer resolution. 
+
