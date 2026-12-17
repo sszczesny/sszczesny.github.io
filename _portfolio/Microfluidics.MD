@@ -1,3 +1,4 @@
+
 ---
 title: "Microfluidics"
 order: 6
@@ -17,9 +18,9 @@ The purpose of this design was to use pinched flow fractionation (PFF) to design
 
 ## Introduction
 
-Pinched flow fractionation is a technique used to increase the distance between particle populations. It works by predicting the streamlines of particles exiting a pinched point using mathematical relationships. Enhanced pinched flow fractionation is used to further increase the distance between particle populations by using a divider to form a sink path and an enhancing path.
+Pinched flow fractionation is a technique used to increase the distance between particle populations. It works by predicting the streamlines of particles exiting a pinched section using mathematical relationships. Buffer fluid pushes particles toward one wall in the pinched section, with the centers of larger particles farther from the wall than those of smaller particles. As the channel gets wider, the particles spread farther apart, and their positions can be predicted. Enhanced pinched flow fractionation (EPFF) is used to further increase the distance between particle populations by using a divider to redirect particle-free fluid, forming a sink path and an enhancing path.
 
-One specific application that requires sorting small particles is in the medical field, where exosomes were isolated from blood plasma for non-invasive cancer biopsies. PFF was used because of its simple setup, with no chemicals required. It was also gentler on the particles, which helped avoid damage. Learn more about this [here](https://pubmed.ncbi.nlm.nih.gov/41789499/).
+One specific application that requires sorting small particles is in the medical field, where exosomes were isolated from blood plasma for non-invasive cancer biopsies. PFF was used because of its simple setup, with no chemicals required. It was also gentler on the biological particles, which helped avoid damage. Traditional particle filters can have issues with clogging, which PFF can help mitigate. Learn more about this [here](https://pubmed.ncbi.nlm.nih.gov/41789499/).
 
 ## Design
 
@@ -29,13 +30,33 @@ The design of the resin mold involved many decisions, such as choosing the outle
 
 *Figure 1: Dimensioned CAD sketch showing the inlets, pinched section, broadening section, and theoretical particle positions.*
 
+*Table 1: Values selected for the pinch and broadening sections.*
+
+| Dimension | Value | Explanation |
+| --- | --- | --- |
+| Channel height | 0.3 mm | Provides enough clearance for the large particles. |
+| Pinch width | 0.6 mm | Follows the recommended 2:1 pinch width-to-channel height ratio. The ratio must be large enough to support the intended flow conditions, but increasing the pinch width too much decreases particle separation. |
+| Broadening width | 19 mm | Maximum possible width while maintaining a 3 mm bonding clearance on each side, which increases particle separation. |
+| Inlet angle | 60 degrees | Recommended angle for converging inlet streams. |
+| Pinch-to-snake distance | 8 mm | Provides enough spacing between the pinch and snake entrance for the streamlines to spread out as they transition between regions, while keeping the snake close enough to capture the particles. |
+
+The points plotted on the Fusion sketch represent the theoretical positions of the two particle populations, each with a minimum and maximum particle size. These positions were parameterized to change based on the values entered in Table 1.
+
 ![Right side of CAD](/assets/img/cad_dimensions2.png)
 
-*Figure 2: Dimensioned CAD sketch showing the snake-like structure and outlet channel geometry.*
+*Figure 2: Dimensioned CAD sketch showing the snake-like structure, theoretical enhanced particle positions, and outlet channel geometry.*
 
-## Instructions
+*Table 2: Values selected for the snake geometry.*
 
-After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the device to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the device while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
+| Dimension | Value | Explanation |
+| --- | --- | --- |
+| Narrow enhancing width | 2.75 mm | |
+
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider.
+
+## Manufacturing Instructions
+
+After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the mold to dry by leaning it upside down for 30 minutes before curing. This helped prevent the IPA from pooling inside the mold while drying and kept the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold.
 
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
 
@@ -43,7 +64,7 @@ After the CAD was completed, the mold was printed with Clear V5 Resin. After the
 
 After drying, the part was cured for 60 seconds without heat. Support material was then removed.
 
-![Plasma Treating](/assets/img/plasma.jpg)
+![Plasma Treating](/assets/img/Plasma-Treating-Image.jpg)
 
 *Figure 4: Plasma treatment process used to prepare the PDMS and glass surfaces for bonding.*
 
@@ -67,4 +88,4 @@ Testing revealed that the particles started to separate but did not separate eno
 
 ## Discussion
 
-I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension.
+I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension. Another issue with my device was the positioning of the outlets.
