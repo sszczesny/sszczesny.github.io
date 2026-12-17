@@ -40,6 +40,7 @@ Additional obstacles were created to account for the surrounding space occupied 
 
 Several forces were applied to the preserve geometries to simulate the loads that the hanger would experience during operation. These included forces associated with rider weight, turning, motor torque, belt tension, and acceleration and braking.
 
+*Table of Forces Utilized*
 | Force | Magnitude | Location Applied | Rationale |
 | --- | --- | --- | --- |
 | Gravity | 9.81 m/s² | Entire model | Accounts for the weight of the hanger. |
@@ -47,22 +48,47 @@ Several forces were applied to the preserve geometries to simulate the loads tha
 | Right Vertical Axle Load | 450 N | Right axle | Represents rider weight and dynamic loading. |
 | Left Lateral Axle Load | 110 N | Left axle | Represents lateral loading during turning. |
 | Right Lateral Axle Load | 110 N | Right axle | Represents lateral loading during turning. |
-| Motor Weight | [Confirm magnitude] | Motor mounting plate (remote force at motor body) | Accounts for the weight of the motor. |
+| Motor Weight | 9 N | Motor mounting plate (remote force at motor body) | Accounts for the weight of the motor. |
 | Motor Reaction Torque | 4 N·m | Motor mounting plate | Represents the reaction torque produced by the motor. |
 | Motor Pulley Belt Force | 520 N | Motor mounting plate (remote force at motor pulley) | Represents the force exerted by the belt on the motor pulley. |
 | Driven Pulley Belt Force | 520 N | Driven axle (remote force at driven pulley) | Represents the opposing belt force on the wheel pulley. |
 | Traction Force | 267 N | Driven axle (remote force) | Represents the force generated during acceleration and braking. |
 
-Fixed constraints were applied at the pivot cup interface and the kingpin and bushing seat to represent the support provided by the baseplate.
+### Load Calculations and Assumptions
 
-Four load cases were created to account for different combinations of acceleration, braking, and turning:
+The forces applied throughout the generative design study were calculated to represent the loads that an electric skateboard truck would experience. Several assumptions were made about the weight of the rider, acceleration of the skateboard, and operation of the motor and belt system. It was assumed that the rider's mass was 90 kg.
 
-- Acceleration and turning to the right
-- Acceleration and turning to the left
-- Braking and turning to the right
-- Braking and turning to the left
+#### Gravity and Rider Weight (Left and Right Vertical Loads)
 
-The direction of the relevant forces and moments was adjusted for each load case.
+Gravity was applied to account for the weight of the hanger itself. The weight of the rider was calculated using the equation F = mg. A rider mass of 90 kg resulted in a total force of 882.9 N. To account for uneven weight distribution during riding, a conservative assumption was made that the entire weight of the rider could be supported by a single truck. This force was divided evenly between the two wheels, resulting in 450 N per wheel. These forces were applied vertically at the ends of the axle to represent the loads transferred from the ground through the wheels.
+
+#### Lateral Forces
+
+Lateral forces were applied to account for the loads experienced by the hanger when the rider turns. A lateral acceleration of approximately 0.25g was assumed. Using the equation F = ma, the total lateral force was calculated to be 90 × 0.25 × 9.81 = 220.73 N. This force was divided evenly between the two wheels, resulting in approximately 110 N applied at each end of the axle.
+
+#### Motor Weight
+
+The weight of the brushless DC motor was also included because the motor mounting plate is integrated into the hanger. The mass of the motor was assumed to be approximately 0.9 kg. Using the equation F = mg, the weight of the motor was calculated to be 0.9 × 9.81 = 8.83 N, which was rounded to 9 N. This force was applied as a remote force at the approximate center of mass of the motor. Applying a remote force allowed the bending moment created by the distance between the motor's center of mass and the mounting plate to also be accounted for.
+
+#### Motor Reaction Torque
+
+A moment was applied to the motor mounting plate to account for the reaction torque created by the motor during operation. The torque required at the driven wheel was calculated using the equation τ = Fr. With a wheel diameter of 90 mm and a traction force of approximately 265 N, the torque at the wheel was calculated to be 265 × 0.045 = 11.93 N·m. A gear reduction ratio of 3:1 was initially assumed, resulting in a required motor torque of 11.93 / 3 = 3.98 N·m. This value was rounded to 4 N·m, or 4,000 N·mm, and applied as a moment about the rotational axis of the motor. 
+
+#### Belt Tension Forces
+
+Forces were applied to account for the tension in the belt connecting the motor pulley to the driven wheel pulley. The pitch radius of the motor pulley was calculated using the equation r = Np / (2π), where N is the number of teeth on the pulley and p is the pitch of the belt. Using an initially assumed 12-tooth motor pulley and a belt pitch of 5 mm, the pitch radius was calculated to be 9.55 mm.
+
+The difference between the tension in the tight and slack sides of the belt was calculated using the equation τ = (T_tight − T_slack)r. Using the calculated motor torque of 4,000 N·mm, the difference in tension was determined to be 4,000 / 9.55 = 419 N. A slack-side tension of 50 N was assumed, resulting in a tight-side tension of 469 N.
+
+Assuming the two sides of the belt were approximately parallel, the total force acting on each pulley was calculated by adding the tight-side and slack-side tensions. This resulted in a force of 469 + 50 = 519 N, which was rounded to 520 N. Two remote forces were applied at the approximate centers of the motor pulley and driven wheel pulley in opposite directions to represent the belt pulling the two pulleys toward each other.
+
+#### Traction Force
+
+A traction force was applied to account for the friction transferred from the ground to the driven wheel during acceleration and braking. An acceleration of approximately 0.3g was assumed. Using the equation F = ma, the traction force was calculated to be 90 × 0.3 × 9.81 = around 267 N. Since the skateboard is driven by a single motor and wheel, the entire traction force was applied to the driven wheel. This was applied as a remote force at the approximate point of contact between the wheel and the ground to account for the moment created by the radius of the wheel. The direction of this force was adjusted between the acceleration and braking load cases.
+
+#### Load Cases and Safety Factor
+
+Multiple load cases were created to account for the different directions of loading that the skateboard truck would experience during operation. This allowed the generative design study to consider multiple riding conditions rather than optimizing the hanger for a single loading scenario. The direction of the relevant forces and moments was adjusted for each load case. A minimum safety factor of 2 was selected to account for uncertainty in the estimated loads and operating conditions. Fixed constraints were applied at the pivot cup interface and the kingpin and bushing seat to represent the support provided by the baseplate.
 
 ### Design Objectives and Materials
 
