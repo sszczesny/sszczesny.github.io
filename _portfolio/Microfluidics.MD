@@ -30,5 +30,7 @@ The purpose of this design was to use pinch flow fractionation (PFF) to design a
 
 ![Microfluidics Device](/assets/img/resin.jpeg)
 
+![Plasma Treating](/assets/img/Plasma-Treating-Image (2).jpg)
+
 ![Setup](/assets/img/fluidsetup.jpeg)
 
