@@ -45,6 +45,9 @@ Additional obstacles were created to account for the surrounding space occupied 
 
 Several forces were applied to the preserve geometries to simulate the loads that the hanger would experience during operation. These included forces associated with rider weight, turning, motor torque, belt tension, and acceleration and braking.
 
+![Forces Applied](/assets/img/forces.png)
+*Visual of Forces Applied in Generative Design*
+
 ### Load Calculations and Assumptions
 
 The forces applied throughout the generative design study were calculated to represent the loads that an electric skateboard truck would experience. Several assumptions were made about the weight of the rider, acceleration of the skateboard, and operation of the motor and belt system. It was assumed that the rider's mass was 90 kg.
