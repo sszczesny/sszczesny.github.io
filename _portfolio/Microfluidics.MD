@@ -67,7 +67,7 @@ It was important to use resin printing over over manufacturing methods because o
 
 *Figure 3: Resin-printed mold used to cast the PDMS microfluidic device.*
 
-After drying, the part was cured for 60 seconds without heat. Support material was then removed.
+After drying, the part was cured for 60 seconds without heat. Support material was then removed. After the mold was resin-printed, my professor used the mold to create the microfluidic device of PDMS. The PDMS was mized at a ratio of 10:1, and then degassed to remove air bubbles and avoid defects. The liquid PDMS was then poured into the resin-printed mold, and cured overnight. Once it was fully cured, the PDMS was carefully removed from the resin mold. The device is not yet complete because it needs a lid for the open side. A glass slide was prepared to be bonded to the PDMS with a Plasma treatment process, and then placed on top of the PDMS. 
 
 ![Plasma Treating](/assets/img/plasma.jpg)
 
