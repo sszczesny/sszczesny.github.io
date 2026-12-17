@@ -139,7 +139,9 @@ The initial generative design study produced two converged outcomes, one for eac
 
 *Interactive CAD model 2. Generatively designed stainless steel hanger.*
 
-The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
+![stress view](/assets/img/stressview.png)
+
+The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The stress view for this design is shown above with low to ideal stress values for all points. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
 
 ## pSLS Printing and Physical Assembly
 
