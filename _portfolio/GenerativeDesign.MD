@@ -161,9 +161,6 @@ The assembled hanger was tested to evaluate the movement of the belt-driven syst
 
 *Figure 4. Demonstration of clearance between the printed hanger and surrounding components during turning.*
 
-## Discussion
-
-<!-- Add discussion here. -->
 
 ## Final Design
 
@@ -179,10 +176,18 @@ The assembled hanger was tested to evaluate the movement of the belt-driven syst
 
 *Figure 6. Final physical assembly of the printed hanger with the existing electric skateboard components.*
 
+## Discussion
+
+
+Generative design worked well with powder bed fusion because it allow complex curves that Fusion created to be tested physically. Generative design is a new technology that has been increasingly used in aerospace and automative industries. One specific commerical example where generative design has been used to reduce the number of components in an assembly is by NASA, who launched a telescope in 2024 using mounting brackets that had been designed by Autodesk's generative design tools. This was useful for them because of aerospace requirements for lightweight structures. Learn more about this technology (here!)[https://digitaldesignnetwork.org/news/modern-uses-of-generative-design/]
+
+Overall, generative design made the design process much more efficient for this project. It is very useful for a project that has specific constraints and goals. It was difficult when mistakes were made and the simulation had to re-run. It took around 30 minutes for my model to run, so I can't imagine the time it takes for larger projects. You also have to be very specific on the constraints because it tends to have a mind of its own. 
+
+
 ## CAD Assembly
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
 *CAD model of the aluminum hanger integrated into the electric skateboard truck and motor assembly.*
 
-Overall, generative design made the design process much more efficient for this project. It is very useful for a project that has specific constraints and goals. It was difficult when mistakes were made and the simulation had to re-run. 
+
