@@ -17,20 +17,33 @@ The purpose of this design was to use pinch flow fractionation (PFF) to design a
 
 ## Introduction
 
+Pinch flow fractionation is a technique to increase the distance between particle populations. It works by predicting the streamlines of particles exited a pinched point with mathematical relationships. Enhanced pinch flow fractionation is used to increase the distance between particle populations by using dividers to form a sink path and an enhancing path. 
+
+One specific instance of an application that requires sorting small particles is in the medical field, where exosomes were isolated from blood plasma for non-invasive cancer biopsies. They used PFF because of the simple setup with no chemicals required. It also was gentler on the cells which avoided damage. Learn more about this [here](https://pubmed.ncbi.nlm.nih.gov/41789499/). 
+
 ## Design
 
-![Part 1 of CAD](/assets/img/cad_dimensions1.png)
+The design of the resin mold involved many decisions, such as choosing the outlet boundaries and the snake-like structure. 
 
-![Part 2 of CAD](/assets/img/cad_dimensions2.png)
+![left side of CAD](/assets/img/cad_dimensions1.png)
+
+![right side of CAD](/assets/img/cad_dimensions2.png)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iJv1x9GGce8?si=K7HiHYpHvqlduRbh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Discussion
+## Instructions and Discussion
+
+After the CAD was completed, the mold was printed with Clear V5 Resin. After the print was complete, it was washed for 5 minutes on the print bed, before being removed from the bed and washed for another 5 minutes. One of the most important steps was to leave the device to dry by leaning it upside down for 30 minutes before curing. This helped to prevent the IPA from pooling inside the device while drying, and keep the mold intact. It was also necessary to avoid any contact with the inside of the uncured mold. 
+
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
+
+After the drying, the part was cured for 60 seconds with no heat. Support material was then removed. 
+
+![Plasma Treating](/assets/img/Plasma-Treating-Image (2).jpg)
 
 ![Microfluidics Device](/assets/img/resin.jpeg)
 
-![Plasma Treating](/assets/img/Plasma-Treating-Image (2).jpg)
+
 
 ![Setup](/assets/img/fluidsetup.jpeg)
 
