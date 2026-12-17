@@ -88,6 +88,18 @@ Obstacle offsets were used to increase the space around components that needed c
 
 The updated design was then evaluated within the original assembly to ensure that the hanger could accommodate the existing components and their intended movement.
 
+*CAD model of the generatively designed aluminum hanger.*
+
+### Stainless Steel Hanger Design
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+
+*CAD model of the generatively designed stainless steel hanger.*
+
+### Aluminum Hanger Assembly
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfed87c06666428efa?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+
 ## pSLS Printing and Physical Assembly
 
 ### pSLS Printing
@@ -138,22 +150,10 @@ The assembled hanger was tested to evaluate the movement of the belt-driven syst
 
 *Figure 6. Final physical assembly of the printed hanger with the existing electric skateboard components.*
 
-## Interactive CAD Models
-
-### Aluminum Hanger Design
+## CAD Assembly
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
-*Interactive CAD model of the generatively designed aluminum hanger.*
+*CAD model of the aluminum hanger integrated into the electric skateboard truck and motor assembly.*
 
-### Stainless Steel Hanger Design
-
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
-
-*Interactive CAD model of the generatively designed stainless steel hanger.*
-
-### Aluminum Hanger Assembly
-
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfed87c06666428efa?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
-
-*Interactive CAD model of the aluminum hanger integrated into the electric skateboard truck and motor assembly.*
+Overall, generative design made the design process much more efficient for this project. It is very useful for a project that has specific constraints and goals. It was difficult when mistakes were made and the simulation had to re-run. 
