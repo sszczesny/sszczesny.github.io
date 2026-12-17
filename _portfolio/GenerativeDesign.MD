@@ -153,13 +153,15 @@ After the final generative design was selected and evaluated for interference, i
 
 ### Physical Assembly and Fit Testing
 
-The printed hanger was then assembled with the physical electric skateboard components. It successfully fit into the pivot cup and accommodated both wheels. The kingpin fit through the preserved cutout, and the motor was bolted onto the motor mounting plate without issue.
-
-The belt and pulleys had sufficient clearance for movement, and no issues were found during assembly.
+The printed hanger was then assembled with the physical electric skateboard components. It successfully fit into the pivot cup and accommodated both wheels. The kingpin fit through the preserved cutout, and the motor was bolted onto the motor mounting plate without issue. The belt and pulleys had sufficient clearance for movement, and no issues were found during assembly.
 
 ![Physical Assembly and Fit Testing](/assets/img/IMG_7208.jpeg)
 
 *Figure 4. Printed hanger assembled with the existing skateboard truck and motor components.*
+
+The generative design was carefully considered also for tool accessiblilty. All of the bolts of the motor mounting plate had clearance for an allen key to access them.
+
+![Allen Key Clearance](/assets/img/allenkey.jpeg)
 
 ### Functional Testing
 
@@ -195,6 +197,6 @@ Overall, generative design made the design process much more efficient for this 
 
 ## CAD Assembly
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf8ffc333467d4bede?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
 
 *Interactive CAD model 3. Aluminum hanger integrated into the electric skateboard truck and motor assembly.*
