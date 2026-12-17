@@ -8,12 +8,12 @@ header:
 gallery:
   - url: /assets/img/skateboardrendering.png
     image_path: /assets/img/skateboardrendering.png
-    alt: "placeholder image 1"
+    alt: "Final generatively designed skateboard truck assembly"
 ---
 
 # Project Design Overview
 
-The purpose of this project was to use Generative Design to design an efficient and lightweight skateboard truck hanger for an electric skateboard. This hanger serves to connect the wheels to the board, withstand rider and turning loads, and attach to a brushless DC motor. This component is typically made of metal and was designed in Fusion as such, but was printed using the pSLS printer to evaluate its fit and functionality.
+The purpose of this project was to use generative design to design an efficient and lightweight skateboard truck hanger for an electric skateboard. This hanger serves to connect the wheels to the board, withstand rider and turning loads, and attach to a brushless DC motor. This component is typically made of metal and was designed in Fusion as such, but was printed using the pSLS printer to evaluate its fit and functionality.
 
 ## Generative Design Process
 
@@ -25,7 +25,7 @@ Several steps were taken throughout the generative design process. The starting 
 
 The original hanger was split into several separate bodies to isolate the functional interfaces that needed to maintain their original geometry and dimensions.
 
-The green preserve geometries selected were the ends of both axles, the pivot cup interface, the motor mounting plate, and the kingpin cutout and bushing seat. Preserving these geometries ensured that the newly generated hanger would remain compatible with the existing skateboard components. The original hanger was not preserved after the kingpin cutout and axles were saved to allow the generative design to create a more efficient structure over it. 
+The green preserve geometries selected were the ends of both axles, the pivot cup interface, the motor mounting plate, and the kingpin cutout and bushing seat. Preserving these geometries ensured that the newly generated hanger would remain compatible with the existing skateboard components. The original hanger was not preserved after the kingpin cutout and axles were saved to allow generative design to create a more efficient structure.
 
 ### Obstacle Geometry
 
@@ -33,6 +33,7 @@ Obstacle geometries were selected to prevent material from being generated in ar
 
 ![Obstacle Geometry](/assets/img/obstacles.png)
 
+*Figure 1. Obstacle geometries defined for the skateboard truck generative design study.*
 
 Additional obstacles were created to account for the surrounding space occupied by the skateboard deck and ground. These geometries helped limit the overall size of the generated hanger and prevent material from extending into areas that could interfere with the operation of the skateboard.
 
@@ -58,7 +59,7 @@ The weight of the brushless DC motor was also included because the motor mountin
 
 #### Motor Reaction Torque
 
-A moment was applied to the motor mounting plate to account for the reaction torque created by the motor during operation. The torque required at the driven wheel was calculated using the equation τ = Fr. With a wheel diameter of 90 mm and a traction force of approximately 265 N, the torque at the wheel was calculated to be 265 × 0.045 = 11.93 N·m. A gear reduction ratio of 3:1 was initially assumed, resulting in a required motor torque of 11.93 / 3 = 3.98 N·m. This value was rounded to 4 N·m, or 4,000 N·mm, and applied as a moment about the rotational axis of the motor. 
+A moment was applied to the motor mounting plate to account for the reaction torque created by the motor during operation. The torque required at the driven wheel was calculated using the equation τ = Fr. With a wheel diameter of 90 mm and a traction force of approximately 265 N, the torque at the wheel was calculated to be 265 × 0.045 = 11.93 N·m. A gear reduction ratio of 3:1 was initially assumed, resulting in a required motor torque of 11.93 / 3 = 3.98 N·m. This value was rounded to 4 N·m, or 4,000 N·mm, and applied as a moment about the rotational axis of the motor.
 
 #### Belt Tension Forces
 
@@ -72,7 +73,8 @@ Assuming the two sides of the belt were approximately parallel, the total force 
 
 A traction force was applied to account for the friction transferred from the ground to the driven wheel during acceleration and braking. An acceleration of approximately 0.3g was assumed. Using the equation F = ma, the traction force was calculated to be 90 × 0.3 × 9.81 = around 267 N. Since the skateboard is driven by a single motor and wheel, the entire traction force was applied to the driven wheel. This was applied as a remote force at the approximate point of contact between the wheel and the ground to account for the moment created by the radius of the wheel. The direction of this force was adjusted between the acceleration and braking load cases.
 
-*Table of Forces Utilized*
+*Table 1. Forces and moments applied in the generative design study.*
+
 | Force | Magnitude | Location Applied | Rationale |
 | --- | --- | --- | --- |
 | Gravity | 9.81 m/s² | Entire model | Accounts for the weight of the hanger. |
@@ -96,10 +98,11 @@ The objective of the generative design study was to minimize the mass of the han
 
 ### Design Iterations
 
-Some issues on early iterations include interference with the large wheel pulley that would restrict motion, and interference along the side of the baseplate. To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study. Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger. 
+Some issues in early iterations included interference with the large wheel pulley that would restrict motion and interference along the side of the baseplate. To address the issues identified in the initial design, additional clearance was incorporated into the obstacle geometries before running another generative design study. Obstacle offsets were used to increase the space around components that needed clearance for rotation or movement. This allowed Fusion to redistribute material around these components rather than manually removing material from the generated hanger.
 
-*Example of hanger interference with assembly: Solved by enlargening offset*
-![Interference](/assets/img/interference.png)
+![Hanger Interference with Assembly](/assets/img/interference.png)
+
+*Figure 2. Example of interference between the generated hanger and the existing assembly, resolved by increasing the obstacle offset.*
 
 The updated design was then evaluated within the original assembly to ensure that the hanger could accommodate the existing components and their intended movement.
 
@@ -109,25 +112,27 @@ The updated design was then evaluated within the original assembly to ensure tha
 
 The initial generative design study produced two converged outcomes, one for each material. Both outcomes met the minimum factor of safety requirement but differed in mass, displacement, and overall geometry.
 
-*Table of Final Iteration: Aluminum vs. Stainless Steel Design *
-| Material | Aluminum | Stainless Steel |
-| Mass (kg) | 0.16  | 0.48 |
-| Min. Safety Factor | 2.288 | 5.713 |
-| Max von Mises Stress (MPa) | 104.916 | 105.025 |
+*Table 2. Comparison of the final generative design outcomes for aluminum and stainless steel.*
 
-*CAD model of the generatively designed Aluminum hanger.*
+| Property | Aluminum AlSi10Mg | Stainless Steel 17-4 PH |
+| --- | --- | --- |
+| Mass (kg) | 0.16 | 0.48 |
+| Minimum Safety Factor | 2.288 | 5.713 |
+| Maximum von Mises Stress (MPa) | 104.916 | 105.025 |
 
-### Aluminum Hanger Assembly
+### Aluminum Hanger Design
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
-*CAD model of the generatively designed stainless steel hanger.*
+*Interactive CAD model 1. Generatively designed aluminum hanger.*
 
 ### Stainless Steel Hanger Design
 
-<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe> 
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cfc736013a86caf9fb?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
-The Aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
+*Interactive CAD model 2. Generatively designed stainless steel hanger.*
+
+The aluminum design was selected for further development due to its lower mass while still meeting the minimum factor of safety requirement. The generated hanger was inserted into the original skateboard assembly to evaluate its fit with the existing components. Although the design met the structural requirements of the study, several areas of interference and insufficient clearance were identified around the pulleys, bushings, and baseplate.
 
 ## pSLS Printing and Physical Assembly
 
@@ -135,9 +140,9 @@ The Aluminum design was selected for further development due to its lower mass w
 
 After the final generative design was selected and evaluated for interference, it was printed using the pSLS printer. Although the printed hanger does not have the same material properties as a typical metal truck, powder printing was an efficient way to reproduce the complex details and curvature of the generated model.
 
-![Hanger Print](/assets/img/IMG_7231.jpeg)
+![Printed Generatively Designed Hanger](/assets/img/IMG_7231.jpeg)
 
-*Figure 1. Final generatively designed skateboard truck hanger printed using the pSLS printer.*
+*Figure 3. Final generatively designed skateboard truck hanger printed using the pSLS printer.*
 
 ### Physical Assembly and Fit Testing
 
@@ -145,22 +150,21 @@ The printed hanger was then assembled with the physical electric skateboard comp
 
 The belt and pulleys had sufficient clearance for movement, and no issues were found during assembly.
 
-![Physical Assembly Test](/assets/img/IMG_7208.jpeg)
+![Physical Assembly and Fit Testing](/assets/img/IMG_7208.jpeg)
 
-*Figure 2. Printed hanger assembled with the existing skateboard truck and motor components.*
+*Figure 4. Printed hanger assembled with the existing skateboard truck and motor components.*
 
 ### Functional Testing
 
 The assembled hanger was tested to evaluate the movement of the belt-driven system and the turning motion of the skateboard truck. Both tests demonstrated that the printed hanger provided sufficient clearance for the observed movements of the existing components.
 
-![GIF of belt turning](/assets/img/gif1.gif)
+![Belt and Pulley Rotation Test](/assets/img/gif1.gif)
 
-*Figure 3. Demonstration of belt and pulley rotation with the printed hanger installed.*
+*Figure 5. Demonstration of belt and pulley rotation with the printed hanger installed.*
 
-![GIF of clearance during turning motion](/assets/img/turninggif.gif)
+![Skateboard Truck Turning Clearance Test](/assets/img/turninggif.gif)
 
-*Figure 4. Demonstration of clearance between the printed hanger and surrounding components during turning.*
-
+*Figure 6. Demonstration of clearance between the printed hanger and surrounding components during turning.*
 
 ## Final Design
 
@@ -168,26 +172,22 @@ The assembled hanger was tested to evaluate the movement of the belt-driven syst
 
 ![Skateboard Truck Final Rendering](/assets/img/skateboardrendering.png)
 
-*Figure 5. Rendering of the final generatively designed hanger integrated into the electric skateboard truck assembly.*
+*Figure 7. Rendering of the final generatively designed hanger integrated into the electric skateboard truck assembly.*
 
 ### Final Physical Assembly
 
-![Skateboard Truck Final Assembly](/assets/img/IMG_7208.jpeg)
+![Skateboard Truck Final Physical Assembly](/assets/img/IMG_7208.jpeg)
 
-*Figure 6. Final physical assembly of the printed hanger with the existing electric skateboard components.*
+*Figure 8. Final physical assembly of the printed hanger with the existing electric skateboard components.*
 
 ## Discussion
 
+Generative design worked well with powder bed fusion because it allowed the complex curves that Fusion created to be tested physically. Generative design is a new technology that has been increasingly used in the aerospace and automotive industries. One specific commercial example where generative design has been used to reduce the number of components in an assembly is by NASA, which launched a telescope in 2024 using mounting brackets that had been designed by Autodesk's generative design tools. This was useful for them because of aerospace requirements for lightweight structures. Learn more about this technology [here!](https://digitaldesignnetwork.org/news/modern-uses-of-generative-design/)
 
-Generative design worked well with powder bed fusion because it allow complex curves that Fusion created to be tested physically. Generative design is a new technology that has been increasingly used in aerospace and automative industries. One specific commerical example where generative design has been used to reduce the number of components in an assembly is by NASA, who launched a telescope in 2024 using mounting brackets that had been designed by Autodesk's generative design tools. This was useful for them because of aerospace requirements for lightweight structures. Learn more about this technology (here!)[https://digitaldesignnetwork.org/news/modern-uses-of-generative-design/]
-
-Overall, generative design made the design process much more efficient for this project. It is very useful for a project that has specific constraints and goals. It was difficult when mistakes were made and the simulation had to re-run. It took around 30 minutes for my model to run, so I can't imagine the time it takes for larger projects. You also have to be very specific on the constraints because it tends to have a mind of its own. 
-
+Overall, generative design made the design process much more efficient for this project. It is very useful for a project that has specific constraints and goals. It was difficult when mistakes were made and the simulation had to be rerun. It took around 30 minutes for my model to run, so I can't imagine the time it takes for larger projects. You also have to be very specific about the constraints because it tends to have a mind of its own.
 
 ## CAD Assembly
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cffed0f2c436433fae?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true" frameborder="0"></iframe>
 
-*CAD model of the aluminum hanger integrated into the electric skateboard truck and motor assembly.*
-
-
+*Interactive CAD model 3. Aluminum hanger integrated into the electric skateboard truck and motor assembly.*
