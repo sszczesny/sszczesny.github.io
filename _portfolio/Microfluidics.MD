@@ -23,7 +23,7 @@ One specific application that requires sorting small particles is in the medical
 
 ## Design
 
-The design of the resin mold involved many decisions, such as choosing the outlet boundaries and the dimensions of the snake-like structure.
+The design of the resin mold involved many decisions, such as choosing the outlet boundaries and the dimensions of the snake-like structure. All of the values selected in the following tables were parameterized in Fusion to have an impact on final particle separation. Once the recommended values were inputted, each value was altered until the highest amount of particle separation was achieved. The ratio of enhancing resistance to sink resistance was also optimized. Fusion made this process much easier as opposed to Excel or hand calculations. 
 
 ![Left side of CAD](/assets/img/cad_dimensions1.png)
 
@@ -50,12 +50,13 @@ The points plotted on the Fusion sketch represent the theoretical positions of t
 | Dimension | Value | Explanation |
 | --- | --- | --- |
 | Narrow enhancing width | 2.75 mm | Increases hydraulic resistance while maintaining 0.3 mm of theoretical clearance between the largest particle and the snake. |
+| Narrow enhancing length | 25 mm | Increased to increase theoretical particle separation |
 | Wide enhancing width | 10 mm | Chosen to balance the expansion of particle trajectories with hydraulic resistance. |
 | Wide enhancing length | 8.25 mm | Selected to balance the snake geometry with the available outlet space. |
 | Snake thickness | 1.5 mm | Large enough to provide sufficient bonding area. |
 | Sink width | 7.5 mm | Determined by the enhancing width and snake thickness. |
 
-The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations.
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. The buffer outlet was the center of the remaining outlet space that wasn't taken up by the first two outlets. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations.
 
 ## Manufacturing Instructions
 
@@ -107,7 +108,7 @@ Testing revealed that the particles started to separate but did not separate eno
 
 ### Future Design Improvements
 
-I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension. Another issue with my device was the positioning of the outlets.
+I believe that reducing the depth of the snake's vertical drop could help address this problem, and in future iterations, I would investigate this dimension. Another issue with my device was the positioning of the outlets. There wasn't enough room for the top outlet to accept the particles. Separation occured, but not as much as my calculations predicted. The outlets were designed under the separation I predicted, and widening the top outlet may have helped for the actual testing situation. 
 
 ### Accommodating a Wider Range of Particle Sizes
 
