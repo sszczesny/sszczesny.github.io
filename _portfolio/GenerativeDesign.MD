@@ -21,11 +21,15 @@ The purpose of this project was to use generative design to design an efficient 
 
 Several steps were taken throughout the generative design process. The starting assembly consisted of the original skateboard truck and motor system with an unoptimized hanger. From the original assembly, preserve and obstacle geometries were carefully defined to determine which components of the original hanger needed to be included in the updated design and which areas needed to remain clear.
 
+![original assembly](/assets/img/originalassembly.png)
+
 ### Preserve Geometry
 
 The original hanger was split into several separate bodies to isolate the functional interfaces that needed to maintain their original geometry and dimensions.
 
 The green preserve geometries selected were the ends of both axles, the pivot cup interface, the motor mounting plate, and the kingpin cutout and bushing seat. Preserving these geometries ensured that the newly generated hanger would remain compatible with the existing skateboard components. The original hanger was not preserved after the kingpin cutout and axles were saved to allow generative design to create a more efficient structure.
+
+![Preserve Geometry](/assets/img/preserve.png)
 
 ### Obstacle Geometry
 
