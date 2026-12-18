@@ -58,7 +58,7 @@ The points plotted on the Fusion sketch represent the theoretical positions of t
 | Snake thickness | 1.5 mm | Large enough to provide sufficient bonding area. |
 | Sink width | 7.5 mm | Determined by the enhancing width and snake thickness. |
 
-The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. The buffer outlet was the center of the remaining outlet space that wasn't taken up by the first two outlets. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations.
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. The buffer outlet was the center of the remaining outlet space that wasn't taken up by the first two outlets. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations. The top outlet had a width of 2.594mm, the second outlet had a width of 6.645mm, and the bottom outlet had a width of 9.761mm. 
 
 ## Manufacturing Instructions
 
@@ -124,3 +124,7 @@ Some factors that limit the minimum particle size include the smoothness of the 
 ## CAD Model
 
 <iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf0929dcb08d6776a6?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
+
+
+### Citations
+Sources not linked in text are sourced from the course instructions, the article Separation Enhancement in pinched flow fractionation from DTU library, or the American Chemical Society article on Pinched Flow Fractionation. 
