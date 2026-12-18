@@ -21,6 +21,8 @@ Pinched flow fractionation is a technique used to increase the distance between 
 
 One specific application that requires sorting small particles is in the medical field, where exosomes were isolated from blood plasma for non-invasive cancer biopsies. PFF was used because of its simple setup, with no chemicals required. It was also gentler on the biological particles, which helped avoid damage. Traditional particle filters can have issues with clogging, which PFF can help mitigate. Learn more about this [here](https://pubmed.ncbi.nlm.nih.gov/41789499/).
 
+This device will separate particles of 53-63 microns and 125-150 microns. A potential real life application of a device like this would be sorting biological samples that are similar sized. 
+
 ## Design
 
 The design of the resin mold involved many decisions, such as choosing the outlet boundaries and the dimensions of the snake-like structure. All of the values selected in the following tables were parameterized in Fusion to have an impact on final particle separation. Once the recommended values were inputted, each value was altered until the highest amount of particle separation was achieved. The ratio of enhancing resistance to sink resistance was also optimized. Fusion made this process much easier as opposed to Excel or hand calculations. 
@@ -72,13 +74,14 @@ One of the most important steps was to leave the mold to dry by leaning it upsid
 
 After drying, the part was cured for 60 seconds without heat. Support material was then removed.
 
+
 ![Microfluidics Mold](/assets/img/resinmold.jpeg)
 
 *Figure 3: Resin-printed mold used to cast the PDMS microfluidic device.*
 
 ### PDMS Casting and Assembly
 
-After the mold was resin-printed, my professor used it to create the microfluidic device out of PDMS. The PDMS base and curing agent were mixed at a ratio of 10:1 and then degassed to remove air bubbles and avoid defects. The liquid PDMS was then poured into the resin-printed mold and cured overnight. Once it was fully cured, the PDMS was carefully removed from the resin mold.
+After the mold was resin-printed, my professor used it to create the microfluidic device out of PDMS. The molds are coated with parylene, a thin polymer coating, that acts as a protective layer between the resin mold and PDMS. It prevents curing inhibition, improves demolding, and helps preserve the features of the mold. The PDMS base and curing agent were mixed at a ratio of 10:1 and then degassed to remove air bubbles and avoid defects. The liquid PDMS was then poured into the resin-printed mold and cured overnight. Once it was fully cured, the PDMS was carefully removed from the resin mold.
 
 The device was not yet complete because the open side of the channels needed to be sealed. The glass slide and PDMS surfaces were prepared for bonding through a plasma treatment process. The two surfaces were then brought into contact to seal the channels.
 
