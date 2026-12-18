@@ -120,3 +120,7 @@ For future applications, this design could accommodate a wider range of particle
 ### Minimum Particle Size Limitations
 
 Some factors that limit the minimum particle size include the smoothness of the mold and printer resolution. One limiting factor is the surface roughness of the channels. For this project, our particles could not be smaller than the approximate surface roughness of 50 microns.
+
+## CAD Model
+
+<iframe src="https://vanderbilt643.autodesk360.com/shares/public/SH0b002QT4f665d759cf0929dcb08d6776a6?mode=embed" width="640" height="480" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"  frameborder="0"></iframe>
