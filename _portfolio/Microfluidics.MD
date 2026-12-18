@@ -58,7 +58,7 @@ The points plotted on the Fusion sketch represent the theoretical positions of t
 | Snake thickness | 1.5 mm | Large enough to provide sufficient bonding area. |
 | Sink width | 7.5 mm | Determined by the enhancing width and snake thickness. |
 
-The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the top particle positions. The middle outlet was designed in a similar manner but with more clearance, making it wider. The buffer outlet was the center of the remaining outlet space that wasn't taken up by the first two outlets. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations. The top outlet had a width of 2.594mm, the second outlet had a width of 6.645mm, and the bottom outlet had a width of 9.761mm. 
+The final theoretical particle positions were included in the sketch for reference. The outlet positions were based on these locations. The top outlet position was determined by averaging the small particle positions. The middle outlet was designed in a similar manner for the large particle positions but with added clearance, making it wider for particles that fall flow. The buffer outlet was the center of the remaining outlet space that wasn't taken up by the first two outlets. From the Fusion model, the equations predicted a minimum separation of approximately 1.7 mm between the particle populations. The top outlet had a width of 2.594mm, the second outlet had a width of 6.645mm, and the bottom outlet had a width of 9.761mm. A resistance ratio achieved in this configuration was 2.331. Pinched and broad setions were optimized to facilitate the greatest particle separation. 
 
 ## Manufacturing Instructions
 
@@ -115,7 +115,7 @@ I believe that reducing the depth of the snake's vertical drop could help addres
 
 ### Accommodating a Wider Range of Particle Sizes
 
-For future applications, this design could accommodate a wider range of particle sizes, but changes would need to be made to the dimensions. The pinch width and channel height would need to be adjusted based on the particle sizes. The theoretical particle positions would also need to be recalculated, and the outlet positions would be altered to match them.
+For future applications, this design could accommodate a wider range of particle sizes, but changes would need to be made to the dimensions. The pinch width and channel height would need to be adjusted based on the particle sizes. The theoretical particle positions would also need to be recalculated, and the outlet positions would be altered to match them. Another way to scale up and increase the separation efficiency would be to have two filtering devices back to back. 
 
 ### Minimum Particle Size Limitations
 
